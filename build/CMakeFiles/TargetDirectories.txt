@@ -1,0 +1,3 @@
+/home/sachin/cpp/cuda_app/build/CMakeFiles/cuda_app.dir
+/home/sachin/cpp/cuda_app/build/CMakeFiles/edit_cache.dir
+/home/sachin/cpp/cuda_app/build/CMakeFiles/rebuild_cache.dir
