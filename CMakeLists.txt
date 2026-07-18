@@ -1,11 +1,14 @@
 cmake_minimum_required(VERSION 3.12) # Bumped slightly for better modern target support
 project(cuda_app LANGUAGES CXX CUDA)
+set(CMAKE_CUDA_ARCHITECTURES 86)
+
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 add_executable(cuda_app 
     src/main.cpp
+    src/matadd.cpp
     cu/matmul.cu
     cu/matadd.cu
 )

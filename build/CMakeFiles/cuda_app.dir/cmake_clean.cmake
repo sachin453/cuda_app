@@ -5,6 +5,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/cuda_app.dir/cu/matmul.cu.o.d"
   "CMakeFiles/cuda_app.dir/src/main.cpp.o"
   "CMakeFiles/cuda_app.dir/src/main.cpp.o.d"
+  "CMakeFiles/cuda_app.dir/src/matadd.cpp.o"
+  "CMakeFiles/cuda_app.dir/src/matadd.cpp.o.d"
   "cuda_app"
   "cuda_app.pdb"
 )

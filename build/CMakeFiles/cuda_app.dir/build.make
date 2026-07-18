@@ -83,11 +83,25 @@ CMakeFiles/cuda_app.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/cuda_app.dir/src/main.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/sachin/cpp/cuda_app/src/main.cpp -o CMakeFiles/cuda_app.dir/src/main.cpp.s
 
+CMakeFiles/cuda_app.dir/src/matadd.cpp.o: CMakeFiles/cuda_app.dir/flags.make
+CMakeFiles/cuda_app.dir/src/matadd.cpp.o: /home/sachin/cpp/cuda_app/src/matadd.cpp
+CMakeFiles/cuda_app.dir/src/matadd.cpp.o: CMakeFiles/cuda_app.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/sachin/cpp/cuda_app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/cuda_app.dir/src/matadd.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/cuda_app.dir/src/matadd.cpp.o -MF CMakeFiles/cuda_app.dir/src/matadd.cpp.o.d -o CMakeFiles/cuda_app.dir/src/matadd.cpp.o -c /home/sachin/cpp/cuda_app/src/matadd.cpp
+
+CMakeFiles/cuda_app.dir/src/matadd.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/cuda_app.dir/src/matadd.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/sachin/cpp/cuda_app/src/matadd.cpp > CMakeFiles/cuda_app.dir/src/matadd.cpp.i
+
+CMakeFiles/cuda_app.dir/src/matadd.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/cuda_app.dir/src/matadd.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/sachin/cpp/cuda_app/src/matadd.cpp -o CMakeFiles/cuda_app.dir/src/matadd.cpp.s
+
 CMakeFiles/cuda_app.dir/cu/matmul.cu.o: CMakeFiles/cuda_app.dir/flags.make
 CMakeFiles/cuda_app.dir/cu/matmul.cu.o: CMakeFiles/cuda_app.dir/includes_CUDA.rsp
 CMakeFiles/cuda_app.dir/cu/matmul.cu.o: /home/sachin/cpp/cuda_app/cu/matmul.cu
 CMakeFiles/cuda_app.dir/cu/matmul.cu.o: CMakeFiles/cuda_app.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/sachin/cpp/cuda_app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CUDA object CMakeFiles/cuda_app.dir/cu/matmul.cu.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/sachin/cpp/cuda_app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CUDA object CMakeFiles/cuda_app.dir/cu/matmul.cu.o"
 	/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler $(CUDA_DEFINES) $(CUDA_INCLUDES) $(CUDA_FLAGS) -MD -MT CMakeFiles/cuda_app.dir/cu/matmul.cu.o -MF CMakeFiles/cuda_app.dir/cu/matmul.cu.o.d -x cu -c /home/sachin/cpp/cuda_app/cu/matmul.cu -o CMakeFiles/cuda_app.dir/cu/matmul.cu.o
 
 CMakeFiles/cuda_app.dir/cu/matmul.cu.i: cmake_force
@@ -102,7 +116,7 @@ CMakeFiles/cuda_app.dir/cu/matadd.cu.o: CMakeFiles/cuda_app.dir/flags.make
 CMakeFiles/cuda_app.dir/cu/matadd.cu.o: CMakeFiles/cuda_app.dir/includes_CUDA.rsp
 CMakeFiles/cuda_app.dir/cu/matadd.cu.o: /home/sachin/cpp/cuda_app/cu/matadd.cu
 CMakeFiles/cuda_app.dir/cu/matadd.cu.o: CMakeFiles/cuda_app.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/sachin/cpp/cuda_app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CUDA object CMakeFiles/cuda_app.dir/cu/matadd.cu.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/sachin/cpp/cuda_app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CUDA object CMakeFiles/cuda_app.dir/cu/matadd.cu.o"
 	/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler $(CUDA_DEFINES) $(CUDA_INCLUDES) $(CUDA_FLAGS) -MD -MT CMakeFiles/cuda_app.dir/cu/matadd.cu.o -MF CMakeFiles/cuda_app.dir/cu/matadd.cu.o.d -x cu -c /home/sachin/cpp/cuda_app/cu/matadd.cu -o CMakeFiles/cuda_app.dir/cu/matadd.cu.o
 
 CMakeFiles/cuda_app.dir/cu/matadd.cu.i: cmake_force
@@ -116,6 +130,7 @@ CMakeFiles/cuda_app.dir/cu/matadd.cu.s: cmake_force
 # Object files for target cuda_app
 cuda_app_OBJECTS = \
 "CMakeFiles/cuda_app.dir/src/main.cpp.o" \
+"CMakeFiles/cuda_app.dir/src/matadd.cpp.o" \
 "CMakeFiles/cuda_app.dir/cu/matmul.cu.o" \
 "CMakeFiles/cuda_app.dir/cu/matadd.cu.o"
 
@@ -123,13 +138,14 @@ cuda_app_OBJECTS = \
 cuda_app_EXTERNAL_OBJECTS =
 
 cuda_app: CMakeFiles/cuda_app.dir/src/main.cpp.o
+cuda_app: CMakeFiles/cuda_app.dir/src/matadd.cpp.o
 cuda_app: CMakeFiles/cuda_app.dir/cu/matmul.cu.o
 cuda_app: CMakeFiles/cuda_app.dir/cu/matadd.cu.o
 cuda_app: CMakeFiles/cuda_app.dir/build.make
 cuda_app: /usr/lib/gcc/x86_64-linux-gnu/13/libgomp.so
 cuda_app: /usr/lib/x86_64-linux-gnu/libpthread.a
 cuda_app: CMakeFiles/cuda_app.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/sachin/cpp/cuda_app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable cuda_app"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/sachin/cpp/cuda_app/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable cuda_app"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/cuda_app.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

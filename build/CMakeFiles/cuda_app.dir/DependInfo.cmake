@@ -11,6 +11,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/sachin/cpp/cuda_app/cu/matadd.cu" "CMakeFiles/cuda_app.dir/cu/matadd.cu.o" "gcc" "CMakeFiles/cuda_app.dir/cu/matadd.cu.o.d"
   "/home/sachin/cpp/cuda_app/cu/matmul.cu" "CMakeFiles/cuda_app.dir/cu/matmul.cu.o" "gcc" "CMakeFiles/cuda_app.dir/cu/matmul.cu.o.d"
   "/home/sachin/cpp/cuda_app/src/main.cpp" "CMakeFiles/cuda_app.dir/src/main.cpp.o" "gcc" "CMakeFiles/cuda_app.dir/src/main.cpp.o.d"
+  "/home/sachin/cpp/cuda_app/src/matadd.cpp" "CMakeFiles/cuda_app.dir/src/matadd.cpp.o" "gcc" "CMakeFiles/cuda_app.dir/src/matadd.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

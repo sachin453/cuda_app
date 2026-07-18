@@ -186,66 +186,15 @@ CMakeFiles/cuda_app.dir/cu/matadd.cu.o : /home/sachin/cpp/cuda_app/cu/matadd.cu 
     /usr/include/c++/13/bits/stl_relops.h \
     /usr/include/c++/13/initializer_list \
     /home/sachin/cpp/cuda_app/inc/matadd.h \
-    /usr/include/c++/13/vector \
-    /usr/include/c++/13/bits/allocator.h \
-    /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
-    /usr/include/c++/13/bits/new_allocator.h \
-    /usr/include/c++/13/bits/memoryfwd.h \
-    /usr/include/c++/13/bits/stl_construct.h \
-    /usr/include/c++/13/bits/stl_uninitialized.h \
-    /usr/include/c++/13/ext/alloc_traits.h \
-    /usr/include/c++/13/bits/alloc_traits.h \
-    /usr/include/c++/13/bits/stl_vector.h \
-    /usr/include/c++/13/bits/stl_bvector.h \
-    /usr/include/c++/13/bits/functional_hash.h \
-    /usr/include/c++/13/bits/hash_bytes.h \
-    /usr/include/c++/13/bits/refwrap.h \
-    /usr/include/c++/13/bits/invoke.h \
-    /usr/include/c++/13/bits/stl_function.h \
-    /usr/include/c++/13/backward/binders.h \
-    /usr/include/c++/13/bits/range_access.h \
-    /usr/include/c++/13/bits/vector.tcc \
-    /usr/include/c++/13/bits/memory_resource.h \
-    /usr/include/c++/13/cstddef \
-    /usr/include/c++/13/bits/uses_allocator.h \
-    /usr/include/c++/13/bits/uses_allocator_args.h \
-    /usr/include/c++/13/tuple \
-    /usr/include/c++/13/thread \
-    /usr/include/c++/13/bits/std_thread.h \
-    /usr/include/c++/13/iosfwd \
-    /usr/include/c++/13/bits/stringfwd.h \
-    /usr/include/c++/13/bits/postypes.h \
-    /usr/include/c++/13/cwchar \
-    /usr/include/wchar.h \
-    /usr/include/x86_64-linux-gnu/bits/wchar.h \
-    /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
-    /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
-    /usr/include/c++/13/bits/unique_ptr.h \
-    /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h \
-    /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h \
-    /usr/include/pthread.h \
-    /usr/include/sched.h \
-    /usr/include/x86_64-linux-gnu/bits/sched.h \
-    /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h \
-    /usr/include/x86_64-linux-gnu/bits/cpu-set.h \
-    /usr/include/x86_64-linux-gnu/bits/setjmp.h \
-    /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
-    /usr/include/c++/13/bits/this_thread_sleep.h \
+    /usr/include/c++/13/chrono \
     /usr/include/c++/13/bits/chrono.h \
     /usr/include/c++/13/ratio \
     /usr/include/c++/13/cstdint \
     /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
     /usr/include/stdint.h \
+    /usr/include/x86_64-linux-gnu/bits/wchar.h \
     /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
     /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
     /usr/include/c++/13/ctime \
     /usr/include/c++/13/bits/parse_numbers.h \
-    /usr/include/c++/13/cerrno \
-    /usr/include/errno.h \
-    /usr/include/x86_64-linux-gnu/bits/errno.h \
-    /usr/include/linux/errno.h \
-    /usr/include/x86_64-linux-gnu/asm/errno.h \
-    /usr/include/asm-generic/errno.h \
-    /usr/include/asm-generic/errno-base.h \
-    /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
-    /usr/lib/gcc/x86_64-linux-gnu/13/include/omp.h
+    /usr/include/c++/13/cstdio

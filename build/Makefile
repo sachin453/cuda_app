@@ -201,6 +201,30 @@ src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/cuda_app.dir/build.make CMakeFiles/cuda_app.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
+src/matadd.o: src/matadd.cpp.o
+.PHONY : src/matadd.o
+
+# target to build an object file
+src/matadd.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/cuda_app.dir/build.make CMakeFiles/cuda_app.dir/src/matadd.cpp.o
+.PHONY : src/matadd.cpp.o
+
+src/matadd.i: src/matadd.cpp.i
+.PHONY : src/matadd.i
+
+# target to preprocess a source file
+src/matadd.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/cuda_app.dir/build.make CMakeFiles/cuda_app.dir/src/matadd.cpp.i
+.PHONY : src/matadd.cpp.i
+
+src/matadd.s: src/matadd.cpp.s
+.PHONY : src/matadd.s
+
+# target to generate assembly for a file
+src/matadd.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/cuda_app.dir/build.make CMakeFiles/cuda_app.dir/src/matadd.cpp.s
+.PHONY : src/matadd.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -219,6 +243,9 @@ help:
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
+	@echo "... src/matadd.o"
+	@echo "... src/matadd.i"
+	@echo "... src/matadd.s"
 .PHONY : help
 
 

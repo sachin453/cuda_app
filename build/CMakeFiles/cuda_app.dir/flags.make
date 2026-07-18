@@ -7,7 +7,7 @@ CUDA_DEFINES =
 
 CUDA_INCLUDES = --options-file CMakeFiles/cuda_app.dir/includes_CUDA.rsp
 
-CUDA_FLAGS = -std=c++17
+CUDA_FLAGS = -std=c++17 "--generate-code=arch=compute_86,code=[compute_86,sm_86]"
 
 CXX_DEFINES = 
 

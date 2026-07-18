@@ -10,7 +10,7 @@
 
 int main()
 {
-    const int N  = 4096;
+    const int N  = 2*4096;
     float *a = get_random_2dmatrix(N,N);
     float *b = get_random_2dmatrix(N,N);
     float *c = get_random_2dmatrix(N,N);
@@ -26,8 +26,8 @@ int main()
     }
 
     {
-        Timer t("matadd_2dmatrix_openmp_cpu");
-        matadd_2dmatrix_openmp_cpu(a,b,c,N,N);
+        Timer t("metadd_2dmatrix_gpu");
+        metadd_2dmatrix_gpu(a,b,c,N,N);
     }
 
     return 0;
